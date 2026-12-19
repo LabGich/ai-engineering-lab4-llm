@@ -20,7 +20,7 @@ ai-engineering-lab4-llm/
 ├── examples/
 │   └── generate_text.py
 │
-└── requirements.txt
+└── pyproject.toml
 ```
 ## Note
 

@@ -1,0 +1,8 @@
+[project]
+name = "ai-engineering-lab4-llm"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+]
